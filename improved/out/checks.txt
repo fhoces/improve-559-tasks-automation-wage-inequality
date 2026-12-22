@@ -1,0 +1,10 @@
+1. Typed numbers against the authors' shipped files: 67 of 67 equal
+2. Single precision: largest change in the eight shares 1.2e-07
+3. Changes made on purpose (cells that pass the rule, cells that round to the printed digits, of 8)
+   none, the translation as it is: 8, 8  0.670 0.555 0.548 0.696 0.643 0.550 0.529 0.723
+   no weights: 0, 0  0.406 0.325 0.193 0.255 0.412 0.341 0.203 0.289
+   industry shifters left out: 4, 2  0.670 0.670 0.565 0.745 0.643 0.643 0.543 0.767
+   manufacturing share left out: 4, 4  0.670 0.555 0.587 0.778 0.643 0.550 0.564 0.778
+   gender and education left out: 6, 4  0.670 0.555 0.544 0.194 0.643 0.550 0.546 0.416
+   share as the gain in R-squared, not the authors' formula: 2, 2  0.670 0.272 0.079 0.019 0.643 0.229 0.069 0.020
+   Table II column 1, share: fitted value without controls, as the authors 0.4994; with controls 0.5066; with task displacement itself 0.5145

@@ -1,0 +1,10 @@
+2026-12-22 04:07:39
+Choices, printed numbers and code fixed at this time, before any regression was run
+e7c704a750d5182150f1f0c2c5ee66217a2e4cea40ad48b347c3ba54c74d9b2e  out/choices.tsv
+eb9d89e069ba1bd21c90aa0bf989998825807abfdb65f48dd501dfc84f0ab4f0  code/01_sumstats.py
+59aceb85af8f1d77f51bfc8233b1f26d0996bb55042ba3cca5b78291c28f73e3  code/02_table1.py
+f5112fa54ae70fce19e949d3b27ee111c4d7399838078573f5487dfe1190c214  code/03_table2_col1.py
+7f075664fa17576e0821297ad203f51df4e16456433ca4bd179a4ea5834f3b1a  code/04_compare.py
+e13875301d966c244116749717b6bd483a7563f60e1d0181224b222263783ea5  code/common.py
+357ade7f88eb81743071c159f05d1f3fbc991200bcebd9b04efbd6ce1e350e7c  code/make_targets.py
+31afdf679407d281f03604160f2f4cb12593b486b6c66bef7c40668ba7d0b359  code/printed_targets.tsv

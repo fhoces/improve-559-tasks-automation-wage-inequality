@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/package/
+improved/inputs/*.dta
+improved/out/sumstats_check.tsv
+improved/test/fixtures/

@@ -1,0 +1,4 @@
+Main, share row of Table I: 8 of 8 pass the rule, 8 of 8 round to the printed digits
+Second, share of Table II column 1: rounds to 0.50
+Other numbers: 58 of 58 round to the printed digits
+RESULT: MATCH

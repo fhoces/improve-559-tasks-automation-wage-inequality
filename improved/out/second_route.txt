@@ -1,0 +1,2 @@
+34 numbers compared, largest difference 4.9e-09
+R version 4.4.0 (2024-04-24) haven 2.5.4 fixest 0.14.0 

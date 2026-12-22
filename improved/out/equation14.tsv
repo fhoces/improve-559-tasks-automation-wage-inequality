@@ -1,0 +1,14 @@
+kind	name	what	rebuilt	ready_made
+variable	tdg_relative_spec_ro33	largest difference over 500 groups	3.4e-08	
+variable	tdg_ro33_bea21_v_cd_87_16	largest difference over 500 groups	1.9e-08	
+variable	tdg_all_bea21_v_cd_87_16	largest difference over 500 groups	8.0e-09	
+variable	tdg_ro33_bea21_t_cd_87_16	largest difference over 500 groups	1.3e-08	
+variable	tdg_all_bea21_t_cd_87_16	largest difference over 500 groups	8.4e-09	
+share	Panel A column 1	with the rebuilt measures, with the ready-made ones	0.669972	0.669972
+share	Panel A column 2	with the rebuilt measures, with the ready-made ones	0.554612	0.554612
+share	Panel A column 3	with the rebuilt measures, with the ready-made ones	0.548225	0.548225
+share	Panel A column 4	with the rebuilt measures, with the ready-made ones	0.695869	0.695869
+share	Panel B column 1	with the rebuilt measures, with the ready-made ones	0.643172	0.643172
+share	Panel B column 2	with the rebuilt measures, with the ready-made ones	0.549835	0.549835
+share	Panel B column 3	with the rebuilt measures, with the ready-made ones	0.528801	0.528801
+share	Panel B column 4	with the rebuilt measures, with the ready-made ones	0.722744	0.722744
