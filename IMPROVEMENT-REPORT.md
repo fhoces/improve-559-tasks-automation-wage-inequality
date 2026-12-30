@@ -5,8 +5,8 @@
 | Study | Tasks, Automation, and the Rise in U.S. Wage Inequality |
 | Authors | Daron Acemoglu and Pascual Restrepo, 2022 |
 | Version used | Econometrica 90(5), September 2022, pages 1973-2016, https://doi.org/10.3982/ECTA19815 |
-| Census score before | 4 of 7: licensed software, needs Stata |
-| Census score after | 6 of 7: our translation of the authors' code runs from the processed data they posted, and the main number matches; marks "our translation" and "processed data" |
+| Census score before | 3 of 6: licensed software, needs Stata |
+| Census score after | 5 of 6: our translation of the authors' code runs from the processed data they posted, and the main number matches; marks "our translation" and "processed data" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 20 November 2026) and Claude Opus 5.6 (code, checks, report; then a second check by another agent on the same model), under the census project's improvement protocol |
 | Cost | 3.59 dollars at API list prices: 1.64 for the translation and its checks and 1.95 for the second check, both of 22 December |
@@ -14,7 +14,7 @@
 ## 1. Summary
 The authors posted their data and code, but the code needs Stata, a paid program. This work adds a Python translation of
 the code behind Table I, which runs on the authors' processed data without Stata. The eight shares of wage changes explained
-by task displacement (Table I, page 1992) all round to the printed digits, which moves the study from 4 to 6 of 7.
+by task displacement (Table I, page 1992) all round to the printed digits, which moves the study from 3 to 5 of 6.
 
 ## 2. What the authors published
 - **The journal's package**, on the Econometric Society page of the article: cleaned data, 14 Stata programs, the authors'
@@ -92,7 +92,7 @@ two numbers that repeat the main ones (both below).
 - **What the match shows:** the authors' programs, as translated here and run on the posted files, give the printed numbers.
   Stata itself was not run. **What it does not show:** that the processed files were built correctly, or that task
   displacement causes the wage changes.
-- It does not go back to the raw data, which are not posted, nor are the programs that clean them. That is why 7 of 7 is not
+- It does not go back to the raw data, which are not posted, nor are the programs that clean them. That is why 6 of 6 is not
   reached. The main run takes the measures of task displacement (equation 14, page 1986) ready-made. The test of section 4 goes one
   step further back, to files that are also processed: wage bills by group and industry, and labor share changes by industry.
   For Panel B those changes are themselves predictions from an industry regression, which was not run again.
